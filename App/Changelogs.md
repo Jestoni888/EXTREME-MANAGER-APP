@@ -1,5 +1,10 @@
 # EXTREME MANAGER Native Changelogs
 
+Extreme Manager 1.5.8
+
+- Optimizing Tweak finder in tools tab for finding tweaks consistency
+ ⚠️ I'm not providing any tweaks there, it's your risks to search whatever tweaks you found or applied, research first using google, any damage done is not my responsibility
+
 Extreme Manager 1.5.7
 
 - Some fixes & optimization
