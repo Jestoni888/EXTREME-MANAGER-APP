@@ -1,5 +1,9 @@
 # EXTREME MANAGER Native Changelogs
 
+Extreme Manager 1.5.9
+
+- Optimizing bandlock features in networking that supports all devices including Snapdragon, tensor, samsung, pixel, Mediatek, Unisoc
+
 Extreme Manager 1.5.8
 
 - Optimizing Tweak finder in tools tab for finding tweaks consistency
