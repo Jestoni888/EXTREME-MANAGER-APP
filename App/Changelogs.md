@@ -1,5 +1,10 @@
 # EXTREME MANAGER Native Changelogs
 
+Extreme Manager 1.6.0
+
+- Added device admin feature for more stabilization of this app (auto granted via root access) 
+- Added scheduler selection in main homepage
+
 Extreme Manager 1.5.9
 
 - Optimizing bandlock features in networking that supports all devices including Snapdragon, tensor, samsung, pixel, Mediatek, Unisoc
