@@ -1,5 +1,10 @@
 # EXTREME MANAGER Native Changelogs
 
+Extreme Manager 1.6.1
+
+- Added sidebar direct control for CPU Governor & Frequency
+- Added sidebar direct control of bandlock network on data
+
 Extreme Manager 1.6.0
 
 - Added device admin feature for more stabilization of this app (auto granted via root access) 
