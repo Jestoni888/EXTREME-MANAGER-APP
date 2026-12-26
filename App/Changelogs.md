@@ -4,6 +4,7 @@ Extreme Manager 1.6.1
 
 - Added sidebar direct control for CPU Governor & Frequency
 - Added sidebar direct control of bandlock network on data
+- Added ADPF (Android Dynamic Performance Framework ) which is automatically optimize during gaming sessions & save battery in non-gaming sessions
 
 Extreme Manager 1.6.0
 
