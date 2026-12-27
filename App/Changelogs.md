@@ -1,5 +1,9 @@
 # EXTREME MANAGER Native Changelogs
 
+Extreme Manager 1.6.2
+
+- Added bypass thermal limit on transsion cameras
+
 Extreme Manager 1.6.1
 
 - Added sidebar direct control for CPU Governor & Frequency
