@@ -1,5 +1,12 @@
 # EXTREME MANAGER Native Changelogs
 
+Extreme Manager 1.6.3
+
+- Added own audio equalizer source code (Experimental feedback on progress) 
+- Adding saturation slider on sidebar
+- Adding background process limit on sidebar
+- Adding direct toggle for developer options enabler on sidebar
+
 Extreme Manager 1.6.2
 
 - Added bypass thermal limit on transsion cameras
