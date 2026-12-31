@@ -1,5 +1,11 @@
 # EXTREME MANAGER Native Changelogs
 
+Extreme Manager 1.6.4
+
+- Added battery monitor & auto pop-ups on apps or process that has higher CPU usages then a function to freeze, disable or force stop them to extend battery life
+- Stabilizing Audio Equalizer to remain active during longer sessions
+
+
 Extreme Manager 1.6.3
 
 - We are just adding sound equalizer source from this repo - https://github.com/Lucksom/Audio_EQ 
