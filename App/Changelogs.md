@@ -1,5 +1,10 @@
 # EXTREME MANAGER Native Changelogs
 
+Extreme Manager 1.6.5
+
+- Added Module Automation in settings to automatically use modules without reboot but not supported on modules with system levels like lsposed & zygisk based modules
+- Added bypass charging in system category on sidebar 
+
 Extreme Manager 1.6.4
 
 - Added battery monitor & auto pop-ups on apps or process that has higher CPU usages then a function to freeze, disable or force stop them to extend battery life
